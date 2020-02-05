@@ -2,7 +2,7 @@
 
 <hr/>
 
-<p align="center"> <h1>Comunicati Stampa</h1></p>
+<h1><p align="center">Comunicati Stampa</p></h1>
 
 <table>
        <tr><td><h2>Nasce la pagina Facebook</h2></td></tr>
