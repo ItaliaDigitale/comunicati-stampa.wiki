@@ -2,6 +2,7 @@
 
 <hr/>
 
-<table>
+<p align="center"><table>
        <h2><tr><td>Nasce la pagina Facebook</td></tr></h2>
 </table>
+</p>
