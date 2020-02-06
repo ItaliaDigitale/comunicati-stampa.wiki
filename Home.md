@@ -2,4 +2,4 @@
 
 <h2><strong><p align ="center"> COMUNICATI STAMPA </p></strong></h2>
 
-<strong> [NASCE LA PAGINA FACEBOOK GITHUB ITALIA](https://github.com/ItaliaDigitale/comunicati-stampa/wiki/NASCE-LA-PAGINA-FACEBOOK-GITHUB-ITALIA) </strong>
+<img src="https://github.com/ItaliaDigitale/comunicati-stampa/blob/master/CopertineComunicati/Pagina%20facebook%20github%20Italia.png">
