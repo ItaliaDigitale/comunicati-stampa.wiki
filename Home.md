@@ -3,5 +3,5 @@
 <hr/>
 
 <table>
-       <tr><td><h2>Nasce la pagina Facebook</h2></td></tr>
+       <tr><td><h2><p align="center">Nasce la pagina Facebook</p></h2></td></tr>
 </table>
