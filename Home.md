@@ -2,6 +2,4 @@
 
 <hr/>
 
-<table>
-       <tr><td><h2>Nasce la pagina Facebook</h2></td></tr>
-</table>
+<strong> NASCE LA PAGINA FECEBOOK GITHUB ITALIA </strong>
