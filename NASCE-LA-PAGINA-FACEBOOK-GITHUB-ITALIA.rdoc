@@ -1,3 +1,3 @@
-<img src="https://github.com/ItaliaDigitale/comunicati-stampa/blob/master/immagini/GitHub%20Italiadigitale.png">
+https://github.com/ItaliaDigitale/comunicati-stampa/blob/master/immagini/GitHub%20Italiadigitale.png
 
 Nasce la pagina Facebook GitHub Italia
